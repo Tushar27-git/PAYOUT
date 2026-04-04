@@ -52,38 +52,7 @@ Real-time, secure communication channel between founders and investors for due d
 
 ---
 
-## 📦 Getting Started
 
-### 1. Prerequisites
-- Node.js 18+
-- A Firebase Project
-
-### 2. Installation
-```bash
-# Clone the repository
-git clone [repository-url]
-
-# Install dependencies
-npm install
-```
-
-### 3. Environment Setup
-Create a `.env.local` file in the root directory and add your Firebase credentials:
-```env
-NEXT_PUBLIC_FIREBASE_API_KEY="your-api-key"
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN="your-project-id.firebaseapp.com"
-NEXT_PUBLIC_FIREBASE_PROJECT_ID="your-project-id"
-NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET="your-project-id.appspot.com"
-NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID="your-sender-id"
-NEXT_PUBLIC_FIREBASE_APP_ID="your-app-id"
-```
-
-### 4. Run Development Server
-```bash
-npm run dev
-```
-
----
 
 ## 🔒 Security Rules
 The platform uses strict Firestore security rules. Ensure you deploy the rules found in `firestore.rules` to your Firebase project:
