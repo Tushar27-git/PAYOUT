@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  @apply bg-dark-900 text-text-primary min-h-screen;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-primary-red text-white 
+           font-semibold rounded-lg hover:bg-primary-red-dark 
+           transition-colors duration-200;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-secondary-blue text-white font-semibold rounded-lg 
+           hover:bg-secondary-blue-dark transition-colors duration-200;
+  }
+
+  .btn-tertiary {
+    @apply px-6 py-3 bg-accent-purple text-white font-semibold rounded-lg 
+           hover:bg-accent-purple-dark transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-dark-800 rounded-lg p-6 border border-dark-600 
+           hover:border-dark-500 transition-colors duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-lg 
+           text-white placeholder-text-secondary focus:outline-none focus:ring-2 
+           focus:ring-primary-red focus:border-primary-red transition-colors duration-200;
+  }
+
+  /* Solid active state for navigation */
+  .nav-active {
+    @apply bg-primary-red text-white;
+  }
+
+  /* Solid chart backgrounds */
+  .chart-container {
+    @apply bg-dark-700 rounded-lg p-4 border border-dark-600;
+  }
+
+  /* Solid progress bars */
+  .progress-bar {
+    @apply h-2 rounded-full overflow-hidden bg-dark-600;
+  }
+
+  .progress-fill-red {
+    @apply h-full bg-primary-red;
+  }
+
+  .progress-fill-blue {
+    @apply h-full bg-secondary-blue;
+  }
+
+  .progress-fill-purple {
+    @apply h-full bg-accent-purple;
+  }
+}
+
+/* Override all gradients with solid colors */
+@layer utilities {
+  /* Replace gradient backgrounds with solid red */
+  .bg-gradient-to-r.from-primary-red,
+  .bg-gradient-to-r.from-primary-red.to-secondary-blue,
+  .bg-gradient-to-br.from-primary-red,
+  .bg-gradient-to-br.from-primary-red.to-secondary-blue {
+    background: #E50914 !important;
+    background-image: none !important;
+  }
+
+  /* Replace gradient backgrounds with solid blue */
+  .bg-gradient-to-r.from-secondary-blue,
+  .bg-gradient-to-r.from-secondary-blue.to-primary-red {
+    background: #0047FF !important;
+    background-image: none !important;
+  }
+
+  /* Replace yellow/orange gradients with solid bright red */
+  .bg-gradient-to-r.from-yellow-500,
+  .bg-gradient-to-r.from-yellow-500.to-orange-500 {
+    background: #E50914 !important;
+    background-image: none !important;
+  }
+
+  /* Replace dark gradients with solid background */
+  .bg-gradient-to-br.from-dark-800 {
+    background: #0A0A0B !important;
+    background-image: none !important;
+  }
+
+  /* Remove all shadow glows */
+  .hover\:shadow-lg,
+  .shadow-lg {
+    box-shadow: none !important;
+  }
+
+  .hover\:shadow-primary-red\/30 {
+    box-shadow: none !important;
+  }
+
+  /* Solid text colors for gradient text */
+  .bg-gradient-to-r.bg-clip-text.text-transparent.from-primary-red {
+    background: none !important;
+    background-clip: unset !important;
+    -webkit-background-clip: unset !important;
+    color: #E50914 !important;
+  }
+
+  .bg-gradient-to-r.bg-clip-text.text-transparent.from-secondary-blue {
+    background: none !important;
+    background-clip: unset !important;
+    -webkit-background-clip: unset !important;
+    color: #0047FF !important;
+  }
+
+  .bg-gradient-to-r.bg-clip-text.text-transparent.from-yellow-500 {
+    background: none !important;
+    background-clip: unset !important;
+    -webkit-background-clip: unset !important;
+    color: #E50914 !important;
+  }
+}

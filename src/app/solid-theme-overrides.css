@@ -1,0 +1,275 @@
+/* 
+ * SOLID MATTE THEME OVERRIDES
+ * High-Contrast Dark Mode with Bright Red, Bright Blue, and Pale Purple
+ * NO gradients, NO glows, NO blur effects
+ */
+
+/* ============================================
+   CRITICAL: Remove ALL gradient backgrounds
+   ============================================ */
+
+/* Force all gradient classes to use solid colors */
+[class*="bg-gradient-to"] {
+  background-image: none !important;
+}
+
+/* Specific gradient to solid conversions */
+.bg-gradient-to-r.from-primary-red,
+.bg-gradient-to-r.from-primary-red.to-secondary-blue,
+.bg-gradient-to-br.from-primary-red,
+.bg-gradient-to-br.from-primary-red.to-secondary-blue {
+  background: #E50914 !important;
+}
+
+.bg-gradient-to-r.from-secondary-blue,
+.bg-gradient-to-r.from-secondary-blue.to-primary-red {
+  background: #0047FF !important;
+}
+
+.bg-gradient-to-r.from-yellow-500,
+.bg-gradient-to-r.from-yellow-500.to-orange-500 {
+  background: #E50914 !important;
+}
+
+.bg-gradient-to-r.from-dark-600,
+.bg-gradient-to-br.from-dark-800 {
+  background: #161618 !important;
+}
+
+/* ============================================
+   Remove ALL shadow effects (no glows)
+   ============================================ */
+
+.shadow-lg,
+.hover\:shadow-lg,
+.shadow-primary-red\/5,
+.shadow-primary-red\/10,
+.shadow-primary-red\/20,
+.shadow-primary-red\/30,
+.hover\:shadow-primary-red\/30 {
+  box-shadow: none !important;
+}
+
+/* ============================================
+   Solid text colors (no gradient text)
+   ============================================ */
+
+.bg-gradient-to-r.bg-clip-text.text-transparent {
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: unset !important;
+}
+
+.bg-gradient-to-r.bg-clip-text.text-transparent.from-primary-red,
+.bg-gradient-to-r.bg-clip-text.text-transparent.from-primary-red.to-secondary-blue {
+  color: #E50914 !important;
+}
+
+.bg-gradient-to-r.bg-clip-text.text-transparent.from-secondary-blue,
+.bg-gradient-to-r.bg-clip-text.text-transparent.from-secondary-blue.to-primary-red {
+  color: #0047FF !important;
+}
+
+.bg-gradient-to-r.bg-clip-text.text-transparent.from-yellow-500 {
+  color: #E50914 !important;
+}
+
+/* ============================================
+   Icon colors - solid Pale Purple
+   ============================================ */
+
+.text-accent-purple,
+nav svg {
+  color: #B794F4 !important;
+}
+
+nav .text-white svg {
+  color: white !important;
+}
+
+/* ============================================
+   Solid buttons (no gradients or glows)
+   ============================================ */
+
+button[class*="bg-gradient"],
+a[class*="bg-gradient"] {
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+button[class*="bg-gradient"].from-primary-red,
+a[class*="bg-gradient"].from-primary-red {
+  background: #E50914 !important;
+}
+
+button[class*="bg-gradient"].from-secondary-blue,
+a[class*="bg-gradient"].from-secondary-blue {
+  background: #0047FF !important;
+}
+
+/* Hover states - solid darker versions */
+button[class*="bg-gradient"].from-primary-red:hover,
+a[class*="bg-gradient"].from-primary-red:hover {
+  background: #B8070F !important;
+}
+
+button[class*="bg-gradient"].from-secondary-blue:hover,
+a[class*="bg-gradient"].from-secondary-blue:hover {
+  background: #0038CC !important;
+}
+
+/* ============================================
+   Progress bars - solid fills
+   ============================================ */
+
+.bg-gradient-to-r.from-primary-red.to-secondary-blue[style*="width"] {
+  background: #E50914 !important;
+  background-image: none !important;
+}
+
+/* ============================================
+   Avatar/Profile circles - solid backgrounds
+   ============================================ */
+
+.rounded-full[class*="bg-gradient"] {
+  background-image: none !important;
+}
+
+.rounded-full.bg-gradient-to-br.from-primary-red {
+  background: #E50914 !important;
+}
+
+.rounded-full.bg-gradient-to-br.from-secondary-blue {
+  background: #0047FF !important;
+}
+
+/* ============================================
+   Badges - solid backgrounds
+   ============================================ */
+
+.rounded-full[class*="from-yellow"] {
+  background: #E50914 !important;
+  background-image: none !important;
+}
+
+/* ============================================
+   Active navigation states - solid red block
+   ============================================ */
+
+nav a[class*="bg-gradient"] {
+  background-image: none !important;
+}
+
+nav a.bg-gradient-to-r.from-primary-red {
+  background: #E50914 !important;
+}
+
+/* ============================================
+   Charts - solid backgrounds and lines
+   ============================================ */
+
+.chart-container,
+[class*="chart"] {
+  background: #1C1C1E !important;
+}
+
+/* Chart lines should be solid, high-visibility */
+svg path[stroke] {
+  stroke-width: 2px !important;
+}
+
+svg path[stroke*="red"] {
+  stroke: #E50914 !important;
+}
+
+svg path[stroke*="blue"] {
+  stroke: #0047FF !important;
+}
+
+svg path[stroke*="purple"] {
+  stroke: #B794F4 !important;
+}
+
+/* ============================================
+   Compatibility scores - solid segmented bars
+   ============================================ */
+
+.compatibility-score {
+  background: #2D2D30;
+  border: 1px solid #2D2D30;
+}
+
+.compatibility-fill-high {
+  background: #0047FF !important;
+}
+
+.compatibility-fill-medium {
+  background: #E50914 !important;
+}
+
+.compatibility-fill-low {
+  background: #B794F4 !important;
+}
+
+/* ============================================
+   Typography overrides
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+  color: #FFFFFF !important;
+}
+
+p, span, div {
+  color: inherit;
+}
+
+.text-gray-400,
+.text-gray-500 {
+  color: #8E8E93 !important;
+}
+
+/* ============================================
+   Border and divider consistency
+   ============================================ */
+
+.border,
+.border-t,
+.border-b,
+.border-r,
+.border-l {
+  border-color: #2D2D30 !important;
+}
+
+/* ============================================
+   Input focus states - solid ring
+   ============================================ */
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none !important;
+  border-color: #E50914 !important;
+  box-shadow: 0 0 0 2px #E50914 !important;
+}
+
+/* ============================================
+   Remove any remaining blur effects
+   ============================================ */
+
+.blur,
+.backdrop-blur,
+[class*="blur"] {
+  filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* ============================================
+   Ensure all backgrounds are solid
+   ============================================ */
+
+.bg-opacity-10,
+.bg-opacity-20,
+.bg-opacity-30 {
+  background-color: #161618 !important;
+}
